@@ -1,6 +1,7 @@
 <h1>opencv 4.0</h1>
-s { color: green }
-<s>1,calib3d</s>
+<!-- background: #fff4e3 -->
+<!-- color: #2d2422 -->
+1,calib3d
   a,calib3d
   b,StereoBM
   c,StereoMatcher
