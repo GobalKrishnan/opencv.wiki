@@ -1,6 +1,6 @@
 <h1>opencv 4.0</h1>
-<span style="color:blue">some *This is Blue italic.* text</span>
-1,calib3d
+s { color: green }
+<s>1,calib3d</s>
   a,calib3d
   b,StereoBM
   c,StereoMatcher
