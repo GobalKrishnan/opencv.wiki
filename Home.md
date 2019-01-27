@@ -1,6 +1,6 @@
 <h1>opencv 4.0</h1>
-
-- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `#f03c15`(1,calib3d)
+<span style="color:blue">some *This is Blue italic.* text</span>
+1,calib3d
   a,calib3d
   b,StereoBM
   c,StereoMatcher
