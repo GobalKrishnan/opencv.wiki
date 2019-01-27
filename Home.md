@@ -1,6 +1,6 @@
 <h1>opencv 4.0</h1>
 
-(1,calib3d) `#f03c15`
+(1,calib3d)
   a,calib3d
   b,StereoBM
   c,StereoMatcher
